@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# env files — NE JAMAIS COMMITER TA CLÉ API
+.env.local
+.env
+
+# next.js
+.next/
+out/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
